@@ -11,9 +11,6 @@ export default defineConfig({
   projectId: 'hwdzm0je',
   dataset: 'production',
 
-  // GitHub Pages base path
-  basePath: '/sanity',
-
   plugins: [
     structureTool(),
     visionTool(),
